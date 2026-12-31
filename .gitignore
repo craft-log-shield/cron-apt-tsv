@@ -1,0 +1,8 @@
+.direnv/
+.ruff_cache/
+*.swp
+*.tmp
+.idea/
+.cache/
+*.log
+.DS_Store
