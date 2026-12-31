@@ -1,0 +1,1 @@
+Formats cron schedule and apt upgradable lists from a file path argument into tab-separated stdout rows while exiting cleanly when downstream closes SIGPIPE.
